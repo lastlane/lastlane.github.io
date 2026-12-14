@@ -1,3 +1,1 @@
-# Replace pub-XXXXXXXXXXXXXXXX with your AdSense publisher ID after approval.
-# ads.txt is read from the root of playheavydriver.github.io.
-# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+google.com, pub-2028461493555356, DIRECT, f08c47fec0942fa0
