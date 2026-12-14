@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://playheavydriver.github.io/sitemap.xml
