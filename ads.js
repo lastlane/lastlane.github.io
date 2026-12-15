@@ -1,4 +1,4 @@
-/* Heavy Driver ads + consent. After AdSense approval, fill the 3 settings below. */
+/* Last Lane ads + consent. After AdSense approval, fill the 3 settings below. */
 (function () {
   var PUB_ID = '';      // e.g. 'ca-pub-1234567890123456'  (leave empty = no ads, no banner)
   var SLOT_TOP = '';    // ad unit id for the top slot, e.g. '1234567890'
